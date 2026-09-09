@@ -1,0 +1,10 @@
+# compiled binary
+/uvm
+
+# goreleaser / release output
+/dist/
+
+# test artifacts
+*.test
+*.out
+coverage.*
